@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Get to Know You 🌸</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Floating Petals -->
+    <div class="petals" id="petals"></div>
+
+    <!-- Background Glow -->
+    <div class="glow glow-one"></div>
+    <div class="glow glow-two"></div>
+
+    <!-- ================= WELCOME SCREEN ================= -->
+
+    <main class="app">
+
+        <section class="screen welcome-screen active" id="welcomeScreen">
+
+            <div class="flower-icon">🌸</div>
+
+            <p class="small-heading">A LITTLE SOMETHING...</p>
+
+            <h1>
+                I have a few<br>
+                <span>questions for you.</span>
+            </h1>
+
+            <p class="welcome-text">
+                Nothing serious. Nothing complicated.
+                Just a few questions to discover the person behind the smile. 🌷
+            </p>
+
+            <button class="primary-btn" id="startBtn">
+                Let's Begin
+                <span>→</span>
+            </button>
+
+            <p class="tiny-text">
+                5 categories · 100 questions · one little journey
+            </p>
+
+        </section>
+
+
+        <!-- ================= QUIZ SCREEN ================= -->
+
+        <section class="screen quiz-screen" id="quizScreen">
+
+            <!-- Top Bar -->
+
+            <div class="quiz-top">
+
+                <button class="back-btn" id="backBtn">
+                    ← Back
+                </button>
+
+                <div class="progress-info">
+
+                    <span id="categoryName">
+                        About You
+                    </span>
+
+                    <span id="questionCounter">
+                        1 / 20
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- Progress -->
+
+            <div class="progress-container">
+
+                <div class="progress-bar" id="progressBar"></div>
+
+            </div>
+
+
+            <!-- Category -->
+
+            <div class="category-container">
+
+                <div class="category-icon" id="categoryIcon">
+                    🌸
+                </div>
+
+                <span id="categoryTitle">
+                    About You
+                </span>
+
+            </div>
+
+
+            <!-- Question Card -->
+
+            <div class="question-card" id="questionCard">
+
+                <p class="question-number" id="questionNumber">
+                    QUESTION 01
+                </p>
+
+                <h2 id="questionText">
+                    What's something that always makes you happy?
+                </h2>
+
+                <div id="answerArea"></div>
+
+            </div>
+
+
+            <!-- Navigation -->
+
+            <div class="navigation">
+
+                <button class="next-btn" id="nextBtn">
+                    Next
+                    <span>→</span>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FINAL QUESTION ================= -->
+
+        <section class="screen final-question-screen" id="finalQuestionScreen">
+
+            <div class="flower-icon">
+                💌
+            </div>
+
+            <p class="small-heading">
+                ONE LAST THING
+            </p>
+
+            <h1>
+                Tell me something
+                <span>worth knowing.</span>
+            </h1>
+
+            <p class="final-question">
+                If someone wanted to know the real you,
+                what's one thing you'd want them to understand?
+            </p>
+
+            <textarea
+                id="finalAnswer"
+                placeholder="Take your time... write whatever feels right."
+            ></textarea>
+
+            <button class="primary-btn" id="finishBtn">
+                Finish the Journey
+                <span>✨</span>
+            </button>
+
+        </section>
+
+
+        <!-- ================= RESULT SCREEN ================= -->
+
+        <section class="screen result-screen" id="resultScreen">
+
+            <div class="result-header">
+
+                <div class="result-flower">
+                    🌷
+                </div>
+
+                <p class="small-heading">
+                    A LITTLE PROFILE
+                </p>
+
+                <h1>
+                    This is <span>you.</span>
+                </h1>
+
+                <p>
+                    Based on the little things you shared.
+                </p>
+
+            </div>
+
+
+            <div class="profile-card">
+
+                <div class="profile-decoration">
+                    ✦
+                </div>
+
+                <h2 id="profileTitle">
+                    A Beautiful Mystery
+                </h2>
+
+                <p id="profileDescription">
+                    Someone worth getting to know.
+                </p>
+
+                <div class="profile-tags" id="profileTags"></div>
+
+                <div class="answer-preview">
+
+                    <div class="preview-label">
+                        YOUR WORDS
+                    </div>
+
+                    <p id="finalAnswerDisplay">
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="ending-message">
+
+                <p>
+                    Thank you for answering all those questions. 🌸
+                </p>
+
+                <span>
+                    Maybe now I know a little more about you.
+                </span>
+
+            </div>
+
+
+            <button class="restart-btn" id="restartBtn">
+                Start Again ↻
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
